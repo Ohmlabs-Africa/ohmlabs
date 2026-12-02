@@ -69,7 +69,7 @@ export default function ProcessTimeline() {
             {/* Header */}
 
             <motion.div
-                initial={shouldReduceMotion ? false : { opacity: 0, y: 40 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: shouldReduceMotion ? 0 : .8 }}
@@ -88,10 +88,9 @@ export default function ProcessTimeline() {
                 </h2>
 
                 <p className="mt-6 max-w-2xl text-base leading-7 text-[var(--color-brand-text-secondary)] sm:text-lg sm:leading-8">
-                    Every engagement follows a structured,
-                    collaborative implementation process that
-                    ensures transparency, efficiency and
-                    measurable business outcomes.
+                    From our first conversation through launch,
+                    you’ll know what’s happening, what comes next
+                    and who is responsible at every stage.
                 </p>
             </motion.div>
 
@@ -104,12 +103,13 @@ export default function ProcessTimeline() {
                 <div
                     className="
                         absolute
-                        left-8
+                        left-[44px]
                         top-0
                         h-full
                         w-[4px]
-                        sm:left-1/2
-                        sm:-translate-x-1/2
+                        sm:left-16
+                        lg:left-1/2
+                        -translate-x-1/2
                         rounded-full
                         bg-neutral-800
                     "
@@ -121,11 +121,12 @@ export default function ProcessTimeline() {
                     style={{ height: lineHeight }}
                     className="
                         absolute
-                        left-8
+                        left-[44px]
                         top-0
                         w-[4px]
-                        sm:left-1/2
-                        sm:-translate-x-1/2
+                        sm:left-16
+                        lg:left-1/2
+                        -translate-x-1/2
                         rounded-full
                         bg-[var(--color-brand-accent)]
                     "
@@ -168,7 +169,6 @@ export default function ProcessTimeline() {
                                         <TimelineCard
                                             step={step}
                                             active={active}
-                                            left={true}
                                         />
                                     )}
                                 </div>
@@ -246,7 +246,6 @@ export default function ProcessTimeline() {
                                         <TimelineCard
                                             step={step}
                                             active={active}
-                                            left={false}
                                         />
                                     )}
                                 </div>

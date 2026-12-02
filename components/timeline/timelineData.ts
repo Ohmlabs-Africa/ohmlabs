@@ -3,60 +3,70 @@ import {
     Search,
     FileText,
     Settings,
-    CircleCheckBig,
+    Handshake,
+    LifeBuoy,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 export interface TimelineStep {
     id: number;
     title: string;
     subtitle: string;
     description: string;
-    icon: any;
+    icon: LucideIcon;
 }
 
 export const timelineSteps: TimelineStep[] = [
     {
         id: 1,
-        title: "Project Inception",
-        subtitle: "Initial Consultation",
+        title: "First Conversation",
+        subtitle: "Goals & Fit",
         description:
-            "We begin with an introductory meeting to understand your business objectives, expected outcomes, stakeholders, timelines and project vision.",
+            "We start by learning about your business, the challenge you want to solve, your goals and the people involved, then agree whether we're a good fit to work together.",
         icon: Rocket,
     },
 
     {
         id: 2,
-        title: "Discovery Meeting",
-        subtitle: "Requirements & Infrastructure",
+        title: "Discovery & Scope",
+        subtitle: "Requirements & Current State",
         description:
-            "Our specialists evaluate your current infrastructure, workflows, software landscape and business processes to identify opportunities and technical requirements.",
+            "Together, we map your workflows, existing systems, constraints and requirements to define the problem clearly and identify the right priorities.",
         icon: Search,
     },
 
     {
         id: 3,
-        title: "Proposal & Planning",
-        subtitle: "Project Approval",
+        title: "Solution Proposal",
+        subtitle: "Approach, Scope & Investment",
         description:
-            "We prepare a detailed proposal covering scope, timelines, deliverables, milestones, implementation strategy and commercial terms before project kickoff.",
+            "We present a recommended solution, proposed deliverables, milestones, schedule and investment for your review before any work begins.",
         icon: FileText,
     },
 
     {
         id: 4,
-        title: "Implementation",
-        subtitle: "Development & Deployment",
+        title: "Project Kickoff",
+        subtitle: "Agreement & Shared Plan",
         description:
-            "Our engineers configure, develop, integrate and rigorously test the solution while keeping stakeholders informed throughout the implementation process.",
-        icon: Settings,
+            "Once the scope is approved, we align on responsibilities, access, communication and milestones so everyone knows how the engagement will run.",
+        icon: Handshake,
     },
 
     {
         id: 5,
-        title: "Delivery",
-        subtitle: "Training & Support",
+        title: "Build & Review",
+        subtitle: "Implementation & Feedback",
         description:
-            "We deploy the final solution, onboard your users, monitor performance and provide ongoing support to ensure long-term operational success.",
-        icon: CircleCheckBig,
+            "We design, build and test the agreed solution, sharing progress and review points so your feedback can guide the work as it takes shape.",
+        icon: Settings,
+    },
+    {
+        id: 6,
+        title: "Launch & Partnership",
+        subtitle: "Handover & Ongoing Support",
+        description:
+            "We prepare the solution for launch, hand over the knowledge your team needs and agree on any ongoing support for the next stage of growth.",
+        icon: LifeBuoy,
     },
 ];
