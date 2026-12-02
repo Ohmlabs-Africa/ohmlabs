@@ -6,23 +6,15 @@ import { TimelineStep } from "./timelineData";
 interface TimelineCardProps {
     step: TimelineStep;
     active: boolean;
-    left: boolean;
 }
 
-export default function TimelineCard({
-    step,
-    active,
-    left,
-}: TimelineCardProps) {
+export default function TimelineCard({ step, active }: TimelineCardProps) {
     const shouldReduceMotion = useReducedMotion();
     const Icon = step.icon;
 
     return (
         <motion.div
-            initial={shouldReduceMotion ? false : {
-                opacity: 0,
-                x: left ? -100 : 100,
-            }}
+            initial={false}
             whileInView={{
                 opacity: 1,
                 x: 0,
